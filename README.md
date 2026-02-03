@@ -84,7 +84,3 @@ export/
 ## Disclaimer
 
 This tool is for **educational and personal archiving purposes only**. Do not use this tool to distribute copyrighted material. Use responsibly and in accordance with Frontend Masters' Terms of Service.
-
-```
-
-```
