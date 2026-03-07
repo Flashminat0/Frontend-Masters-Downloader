@@ -38,7 +38,7 @@ A robust, semi-automated tool to archive your owned Frontend Masters courses for
 Run the script by providing the URL of the course you want to download.
 
 ```bash
-node index.js "[https://frontendmasters.com/courses/YOUR-COURSE-SLUG/](https://frontendmasters.com/courses/YOUR-COURSE-SLUG/)"
+node index.js "https://frontendmasters.com/courses/YOUR-COURSE-SLUG/"
 
 ```
 
